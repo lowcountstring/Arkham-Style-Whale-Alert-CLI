@@ -28,3 +28,4 @@ Whether you are a trader looking to stay ahead of market liquidity shifts, an an
 Get the latest stable version of the CLI tool and start tracking whale movements right away.
 
 👉 **[Download from Releases](../../releases)**
+ 
